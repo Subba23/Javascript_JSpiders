@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        input{
+            margin-top: 5px;
+        }
+        button{
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <h1>Registration Form</h1>
+    <input type="text" placeholder="Username">
+    <br>
+    <input type="text" placeholder="First Name">
+    <br>
+    <input type="text" placeholder="Last Name">
+    <br>
+    <input type="tel" placeholder="Phone Number">
+    <br>
+    <input type="email" placeholder="E-Mail">
+    <br>
+    <input type="password" placeholder="Password">
+    <br>
+    <button onclick="registration()">Register</button>
+    <br>
+    <p>Already have an Account? <a href="./LoginForm.html">Login</a> </p>
+    </form>
+
+    <script>
+        let registration=()=>{
+            let inputTags=document.getElementsByTagName("input");
+            let userName=inputTags[0].value;
+            let userFirstName=inputTags[1].value;
+            let userLastName=inputTags[2].value;
+            let userPhNo=inputTags[3].value;
+            let userEmail=inputTags[4].value;
+            let userPassword=inputTags[5].value;
+
+           //console.log(userName,userFirstName,userLastName,userPhNo,userEmail,userPassword);
+
+            localStorage.setItem("Username",userName);
+            localStorage.setItem("UserFirstName",userFirstName);
+            localStorage.setItem("UserLastName",userLastName);
+            localStorage.setItem("UserPhNo",userPhNo);
+            localStorage.setItem("UserEmail",userEmail);
+            localStorage.setItem("UserPassword",userPassword);
+            open("./LoginForm.html")
+        }
+    </script>
+</body>
+</html>

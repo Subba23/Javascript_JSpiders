@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <style>
+        input{
+            margin-top: 5px;
+        }
+        button{
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+   <form action="">
+     <h1>Login Form</h1>
+
+    <input type="text" placeholder="Username" id="username">
+    <br>
+    <input type="email" placeholder="E-Mail" id="emai">
+    <br>
+    <input type="password" placeholder="Password" id="pass">     
+    <button onclick="login()">Login</button>
+    <br>
+    <p>Don't have an Account? <a href="./RegForm.html">Regiter</a></p>
+
+   </form>
+    <script>
+       let login=()=>{
+         let username=document.getElementById("username").value;
+        let useremail=document.getElementById("emai").value;
+        let userpassword=document.getElementById("pass").value;
+
+        let regusername=localStorage.getItem("Username")
+        let reguseremail=localStorage.getItem("UserEmail")
+        let reguserpassword=localStorage.getItem("UserPassword")
+
+        if(regusername==username && reguseremail==useremail && reguserpassword==userpassword)
+        {
+            open("./Home.html")
+        }  
+        else
+        {
+            alert("Invalid Crediantials");
+        }
+       }
+    </script>
+</body>
+</html>

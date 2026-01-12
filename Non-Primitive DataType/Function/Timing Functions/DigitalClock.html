@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Stopwatch</h2>
+<h1 id="display">0.000</h1>
+
+<button onclick="startWatch()">Start</button>
+<button onclick="stopWatch()">Stop</button>
+<button onclick="resetWatch()">Reset</button>
+
+<script>
+let ms = 0;
+let interval;
+
+function startWatch() {
+    interval = setInterval(() => {
+        ms += 10;
+        document.getElementById("display").textContent = (ms / 1000).toFixed(3);
+    }, 10);
+}
+
+function stopWatch() {
+    clearInterval(interval);
+}
+
+function resetWatch() {
+    clearInterval(interval);
+    ms = 0;
+    document.getElementById("display").textContent = "0.000";
+}
+</script>
+
+</body>
+</html>

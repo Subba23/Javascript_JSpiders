@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 500px;
+            height: 500px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <button id="previous" ><</button>
+    <div>
+        <img src="" alt="" id="image">
+    </div>
+    <button id="next">></button>
+    
+    <script>
+         let arr=["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDLXc3h5nv50EtOXmSd76iVLtPFcwlr5gFUg&s",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFYqoKTu_o3Zns2yExbst2Co84Gpc2Q1RJbA&s",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s"]
+ 
+    let next=document.getElementById("next");
+    let previous=document.getElementById("previous");
+    let image=document.getElementById("image"); 
+
+    let index=0;
+
+    next.addEventListener("click",()=>{
+        index++;
+        if(index>arr.length-1)
+        {
+            next.disabled=true;
+        }
+        previous.disabled=false;
+        image.src=arr[index];
+    })
+
+    previous.addEventListener("click",()=>{
+        index--;
+        if(index<0)
+        {
+            previous.disabled=true;
+        }
+        next.disabled=false;
+        image.src=arr[index];
+    })
+    </script>
+</body>
+</html>

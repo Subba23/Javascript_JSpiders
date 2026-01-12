@@ -1,0 +1,101 @@
+1️⃣ Button → change its own text
+2️⃣ Image → blur on hover
+3️⃣ Div → change size on click
+4️⃣ Show “Mouse Inside” / “Mouse Outside”
+5️⃣ Like button (❤️) toggle color on click
+6️⃣Press Ctrl + s → show alert "Saved"
+7️⃣Press Escape → clear input
+8️⃣Convert typed text to uppercase automatically
+9️⃣Disable typing after 10 characters 
+
+Q1️⃣ Button Text Change
+Create a button.
+When the user clicks the button, the button text should change to "Clicked".
+
+Q2️⃣ Div Size Change
+Create a <div> with fixed width and height.
+When the user clicks the div, it should increase its size.
+
+Q3️⃣ Like Button Toggle ❤️
+Create a heart (❤️) button.
+On each click:
+First click → heart turns red
+Second click → heart turns gray
+
+Q4️⃣ Click Counter
+Create a button and a paragraph.
+Each time the button is clicked, increase the count and display it.
+
+Q5️⃣ Image Blur on Hover
+Create an image.
+When the mouse enters the image, apply a blur effect
+When the mouse leaves, remove the blur
+
+Q6️⃣ Mouse Inside / Outside Message
+Create a box (div).
+When the mouse is inside the box, show text: "Mouse Inside"
+When the mouse is outside, show text: "Mouse Outside"
+
+Q7️⃣ Background Color on Hover
+Create a button.
+On mouse hover → background color becomes yellow
+On mouse leave → background color becomes white
+
+Q8️⃣ Ctrl + S Save Alert
+Detect keyboard input.
+When the user presses Ctrl + S, show an alert:
+👉 "Saved"
+
+Q9️⃣ Escape Key Clear
+Create an input field.
+When the user presses the Escape key, the input field should be cleared.
+
+Q🔟 Uppercase Converter
+Create an input field.
+As the user types, the text should be automatically converted to uppercase.
+
+Q1️⃣1️⃣ Character Limit
+Create an input field.
+Allow the user to type only 10 characters.
+After 10 characters, typing should be disabled.
+
+
+Q1️⃣2️⃣ Login Enter Key
+Create an input field for username.
+When the user presses Enter, display:
+👉 "Welcome, <username>"
+
+Q1️⃣3️⃣ Block Numbers
+Create an input field.
+If the user tries to type numbers, show an alert:
+👉 "Numbers not allowed"
+
+Q1️⃣4️⃣ Right Click Disable
+Create a box.
+Disable right-click on that box and show an alert.
+
+Q1️⃣5️⃣ Long Press Detection
+Create a button.
+On mouse press → show "Holding..."
+On mouse release → show "Released"
+
+Q1️⃣6️⃣ Double Click Action
+Create a div.
+On double click, change its background color.
+
+Q1️⃣7️⃣ Keyboard Shortcut Theme
+Press:
+T → change page theme to dark
+L → change page theme to light
+
+Q1️⃣8️⃣ Live Mouse Coordinates
+Create a container.
+Show the X and Y mouse position while moving inside it.
+
+Q1️⃣9️⃣ Disable Paste
+Create an input field.
+Prevent the user from pasting content.
+
+Q2️⃣0️⃣ Show Typed Length
+Create an input field.
+Show live character count below it. 

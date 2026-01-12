@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+
+</head>
+<body>
+    <h1>Timer</h1>
+    <div>
+        <span id="hours"></span>
+        <span>:</span>
+        <span id="min"></span>
+        <span>:</span>
+        <span id="sec"></span>
+    </div>
+
+    <script>
+        let hours=document.getElementById("hours");
+        let min=document.getElementById("min");
+        let sec=document.getElementById("sec");
+        let hcount=5;
+        let mcount=58;
+        let scount=59;        
+            hours.innerHTML=`${5}`
+            min.innerHTML=`${59}`
+            sec.innerHTML=`${59}`
+            setInterval(()=>{
+                setTimeout(()=>{
+            sec.innerText=`${scount--}`;
+            if(scount==0)
+            {
+                setTimeout(()=>{
+                scount=59;             
+                min.innerHTML=`${mcount--}`;
+                setTimeout(()=>{
+                 if(mcount==0)
+                {
+                    mcount=59;
+                    hours.innerHTML=`${hcount--}`
+                }
+               })
+                })
+            }
+            })
+            },100)
+    </script>
+</body>
+</html>

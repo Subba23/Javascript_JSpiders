@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Data</title>
+</head>
+<body>
+    <table border="1px" id="tables">
+        <thead>
+            <tr id="thead"></tr>
+        </thead>
+        <tbody id="tbody">
+
+        </tbody>
+    </table>
+
+    <script>
+        let thead=document.getElementById("thead");
+        let tbody=document.getElementById("tbody");
+        let users=[
+        {id:352,name:"dnfmesdyn",username:"srth54y",age:32},
+        {id:352,name:"dnfmesdyn",username:"srth54y",age:32},
+        {id:352,name:"dnfmesdyn",username:"srth54y",age:32},
+        {id:352,name:"dnfmesdyn",username:"srth54y",age:32},
+        {id:352,name:"dnfmesdyn",username:"srth54y",age:32}]
+         
+        console.log(users);
+        console.log(Object.keys(users[0]));
+        let theadData=['id', 'name', 'username', 'age'];
+        
+        theadData.map(res=>thead.innerHTML+=`<th>${res}</th>`)
+        users.map(user=>tbody.innerHTML+=`<tr>
+            <td>${user.id}</td>
+            <td>${user.name}</td>
+            <td>${user.username}</td>
+            <td>${user.age}</td>
+            </tr>`)
+           
+    </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0px;
+            padding: 0px;
+        }
+        table{
+            width: 500px;
+            height: 500px;
+            text-align: center;
+            font-size: 50px;
+            margin-top: 20px;
+            margin-left: 600px;
+        }
+        input{
+            width: 500px;
+            height: 50px;
+            font-size: 50px;
+            margin-top: 100px;
+            margin-left: 600px;
+        }
+    </style>
+</head>
+<body>
+    <input readonly type="text">
+    <br>
+    <table border="1" style="border: 2px solid black;">
+        <tr>
+            <td onclick="emptyField()">CE</td>
+             <td onclick="back()"><<<</td>
+            <td onclick="getValue(event)">*</td>
+            <td onclick="getValue(event)">/</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">7</td>
+            <td onclick="getValue(event)">8</td>
+            <td onclick="getValue(event)">9</td>
+            <td onclick="getValue(event)">-</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">4</td>
+            <td onclick="getValue(event)">5</td>
+            <td onclick="getValue(event)">6</td>
+            <td onclick="getValue(event)">+</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">1</td>
+            <td onclick="getValue(event)">2</td>
+            <td onclick="getValue(event)">3</td>
+            <td rowspan="2" onclick="result()">=</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">0</td>
+            <td onclick="getValue(event)">.</td>
+            <td onclick="getValue(event)">%</td>
+        </tr>
+    </table>
+    <script src="./calci.js"></script>
+</body>
+</html>

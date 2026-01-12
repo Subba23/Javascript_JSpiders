@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Image Loader After Some Time</title>
+</head>
+<body>
+    <div>
+        <img src="" alt="" id="image">
+    </div>
+    <script>
+         let arr=["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDLXc3h5nv50EtOXmSd76iVLtPFcwlr5gFUg&s",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFYqoKTu_o3Zns2yExbst2Co84Gpc2Q1RJbA&s",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s"]
+
+        let image=document.getElementById("image");
+        let index=0;
+
+        image.src=arr[index];
+
+        setInterval(function(){
+            index++;
+            if(index>=arr.length)
+            {
+                index=0;
+            }
+            image.src=arr[index];
+        },3000)
+    </script>
+</body>
+</html>

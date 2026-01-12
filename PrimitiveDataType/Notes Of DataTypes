@@ -1,0 +1,14 @@
+There are 2 types of Datatypes :-
+
+1) Primitive Datatype
+        - number - 1,1.35,-1,...ect
+        - string - ''/""/``
+        - boolean - true (or) false
+        - undefined - var a;
+        - null - {}=null
+        - bigInt - 134n
+        - Symbol() - Compares with reference
+2) Non-Primitive Datatype
+        - array - {}
+        - object - []
+        -function - ()
